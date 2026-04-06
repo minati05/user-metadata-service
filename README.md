@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # User Metadata Service
 
 ## Overview
@@ -203,3 +204,7 @@ Minati Sahoo
 
 Java Backend Developer  
 Spring Boot | Microservices | Observability | Reliability
+=======
+# user-metadata-service
+Spring Boot User Metadata Service with Retry, Circuit Breaker, Metrics, and Logging
+>>>>>>> be69b2596252cae1a001dad8117a773a5f4976da
